@@ -1,4 +1,5 @@
 # src/test/modules/pg_cron/Makefile
+PYTEST_TESTS = 1
 
 EXTENSION = pg_cron
 
